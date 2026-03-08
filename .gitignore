@@ -1,0 +1,8 @@
+__pycache__/
+*.stl
+*.obj
+*.png
+*.jpg
+*.jpeg
+*.bmp
+.env

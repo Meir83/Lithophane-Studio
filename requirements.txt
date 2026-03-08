@@ -1,0 +1,6 @@
+streamlit
+numpy
+trimesh
+scipy
+Pillow
+opencv-python-headless
